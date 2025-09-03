@@ -1,0 +1,380 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Kumbh Sans', sans-serif;
+}
+
+.navbar{
+    background: #cfb37b;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.navbar__container{
+    display: flex;
+    justify-content: space-between;
+    height: 80px;
+    z-index: 1;
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 30px;
+}
+
+#navbar__logo{
+    background-color: #b1c7a8;
+    background-image: linear-gradient(to top, #081503 0%, #5e8051 100%);
+    background-size: 100%;
+    -webkit-background-clip: text;
+    -moz-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -moz-text-fill-color: transparent;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 2rem;
+}
+
+.fa-gem{
+    margin-right: 0.5rem;
+}
+
+.navbar__menu{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    text-align: center;
+    margin-left: auto;
+}
+
+.navbar__item{
+    height: 80px;
+}
+
+.navbar__links{
+    color: #103104;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    padding: 0 1rem;
+    height: 100%;
+}
+
+.navbar__links:hover{
+    background: #bca060;
+    transition: all 0.3s ease;
+    height: 100%;
+    width: 100%;
+}
+
+.navbar__btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 1rem;
+    width: 20%;
+    margin-left: -40px;
+    margin-right: -100px;
+}
+
+.button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    padding: 10px 15px;
+    height: 100%;
+    width: 50%;
+    border: none;
+    outline: none;
+    border-radius: 4px;
+    background: #103104;
+    color: #fff;
+}
+
+.button:hover{
+    background: #bca060;
+    transition: all 0.3s ease;
+}
+
+/*Hero Section CSS*/
+.main{
+    background-color: #cdbfa2
+}
+
+.main__container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    justify-self: center;
+    margin: 0 auto;
+    height: 90vh;
+    background-color: #cdbfa2;
+    z-index: 1;
+    width: 100%;
+    max-width: 1300px;
+    padding: 0 50px
+}
+
+.main__content h1{
+    margin-top: 100px;
+    font-size: 4rem;
+    background-color:#b2a076;
+    background-image: linear-gradient(to top, #7c6b43 0%, #4a3911 100%);
+    background-size: 100%;
+    -webkit-background-clip: text;
+    -moz-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -moz-text-fill-color:transparent;
+}
+
+.main__content h2{
+    font-size: 4rem;
+    background-color:#b2a076;
+    background-image: linear-gradient(to top, #204f06 0%, #216d16be 100%);
+    background-size: 100%;
+    -webkit-background-clip: text;
+    -moz-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -moz-text-fill-color:transparent;
+}
+
+.main__content p{
+    margin-top: 1rem;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #103104
+}
+
+.main__img--container{
+    text-align: center;
+}
+
+#main__img{
+    height: 80%;
+    width: 80%
+}
+
+/* Services section CSS */
+.services{
+    background: #cdbfa2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 300vh;
+}
+
+.services h1{
+    margin-top:2.5rem;
+    background-color:#103104;
+    background-image: linear-gradient(to right, #052d10 0%, #337456 100%);
+    background-size: 100%;
+    margin-bottom: 1rem;
+    font-size: 2.5rem;
+    -webkit-background-clip: text;
+    -moz-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -moz-text-fill-color:transparent;
+}
+
+.services__container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-left: 60px;
+}
+
+.services__card1{
+    margin: 1rem;
+    height: 600px;
+    width: 1500px;
+    border-radius: 4px;
+    background-image:linear-gradient(
+            to bottom,
+            rgba(0,0,0,0) 0%,
+            rgba(15, 15, 10, 0.548) 100%
+        ),
+        url('eden-project-biomes-playground.jpg');
+    background-size: cover;
+    position: relative;
+    color: #fff;
+}
+
+.services__card2{
+    margin: 1rem;
+    height: 600px;
+    width: 1500px;
+    border-radius: 4px;
+    background-image:linear-gradient(
+            to bottom,
+            rgba(0,0,0,0) 0%,
+            rgb(15, 15, 10,0.548) 100%
+        ),
+        url('arquitectura-medioambiental.jpg');
+    background-size: cover;
+    position: relative;
+    color: #fff;
+}
+
+.services__card3{
+    margin: 1rem;
+    height: 600px;
+    width: 1500px;
+    border-radius: 4px;
+    background-image:linear-gradient(
+            to bottom,
+            rgba(0,0,0,0) 0%,
+            rgb(15, 15, 10,0.548) 100%
+        ),
+        url('beijing-daxing-international-airport-aerial.jpg');
+    background-size: cover;
+    position: relative;
+    color: #fff;
+}
+
+.services h2{
+    position: absolute;
+    top: 300px;
+    left: 60px;
+    font-size: 2rem;
+    z-index: 1;
+}
+
+.services h2::after{
+    content: '';
+    position: absolute;
+    top: -3px;
+    left: -100px;
+    width: 1000%;
+    height: 140%;
+    background-color: rgba(144, 144, 144, 0.776);
+    z-index: -1;
+    transition: background-color 0.5s ease;
+}
+
+.services p{
+    position: absolute;
+    top: 350px;
+    left: 60px;
+    font-size: 1.2rem;
+    z-index: 1;
+}
+
+.services p::after{
+    content: '';
+    position: absolute;
+    top: 6.5px;
+    left: -100px;
+    width: 1000%;
+    height: 140%;
+    background-color: rgba(144, 144, 144, 0.776);
+    z-index: -1;
+    transition: background-color 0.5s ease;
+}
+
+.services__card1 {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer
+}
+
+.services__card1:hover h2::after,
+.services__card1:hover p::after{
+    background-color: #4a3911;
+    transition: background-color 0.5s ease;
+}
+
+.services__card1::after{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    background-color: #4a3911;
+    transition: width 0.5s ease;
+    z-index: -2;
+}
+
+.services__card1:hover::after{
+    width: 100%
+}
+
+.services__card1{
+    cursor: pointer;
+}
+
+.services__card2 {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer
+}
+
+.services__card2:hover h2::after,
+.services__card2:hover p::after{
+    background-color: #4a3911;
+    transition: background-color 0.5s ease;
+}
+
+.services__card2::after{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    background-color: #4a3911;
+    transition: width 0.5s ease;
+    z-index: -2;
+}
+
+.services__card2:hover::after{
+    width: 100%
+}
+
+.services__card2{
+    cursor: pointer;
+}
+
+.services__card3 {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer
+}
+
+.services__card3:hover h2::after,
+.services__card3:hover p::after{
+    background-color: #4a3911;
+    transition: background-color 0.5s ease;
+}
+
+.services__card3::after{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    background-color: #4a3911;
+    transition: width 0.5s ease;
+    z-index: -2;
+}
+
+.services__card3:hover::after{
+    width: 100%
+}
+
+.services__card3{
+    cursor: pointer;
+}
+
+

@@ -1,0 +1,216 @@
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+    font-family:'Kumbh Sans', sans-serif;
+}
+
+
+.navbar{
+    background:#cfb37b;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.navbar__container{
+    display: flex;
+    justify-content: space-between;
+    height: 80px;
+    z-index: 1;
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 30px;
+}
+
+#navbar__logo{
+    background-color: #b1c7a8;
+    background-image: linear-gradient(to top, #081503 0%, #5e8051 100%);
+    background-size: 100%;
+    -webkit-background-clip: text;
+    -moz-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -moz-text-fill-color: transparent;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 2rem;
+}
+
+.fa-gem{
+    margin-right:0.5rem;
+}
+
+.navbar__menu{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    text-align: center;
+    margin-left: auto;
+}
+
+.navbar__item{
+    height: 80px;
+}
+
+.navbar__links{
+    color:#103104;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    text-decoration: none;
+    padding: 0 3rem;
+    height: 100%;
+}
+
+.navbar__links:hover{
+    background:#bca060;
+    transition:all 0.3s ease;
+    height:100%;
+    width:100;
+}
+
+
+.navbar__btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 1rem;
+    width: 20%;
+    margin-left: -40px;
+    margin-right: -100px;
+}
+
+.button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    padding: 10px 15px;
+    height: 100%;
+    width: 55%;
+    border: none;
+    outline: none;
+    border-radius: 4px;
+    background: #103104;
+    color: #fff;
+    margin-left: 15px;
+}
+
+.button:hover{
+    background: #bca060;
+    transition: all 0.3s ease;
+}
+
+/* FAQ Whole: As mentioned before */
+.faq-whole {
+    background-color: #cdbfa2;
+    display: grid;
+    grid-template-columns: 1fr; /* Adjust to 1 column to prevent overlap */
+    justify-items: center; /* Center the content */
+    align-items: flex-start;
+    margin: 0 auto;
+    background-color: #cdbfa2;
+    width: 100%;
+    max-width: 1600px;
+    padding: 120px 50px; /* Maintain padding */
+}
+
+/* FAQ Head: Add margin and center the heading */
+.faq-head {
+    font-size: 1.5rem; /* Adjust the size as needed */
+    color: #103104;
+    margin-bottom: 20px; /* Add space below the heading */
+    text-align: center; /* Center the heading */
+}
+
+/* FAQ Container */
+.faq-container {
+    width: 100%;
+    max-width: 800px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin: 50px auto; /* Ensure it's centered */
+    overflow: hidden;
+}
+
+
+.faq-item {
+    margin-bottom: 20px;
+}
+
+.faq-question {
+    font-size: 1.5em;
+    color: #103104;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.faq-answer {
+    font-size: 1.2em;
+    color: #292828;
+    display: none;
+}
+
+.faq-question:hover {
+    color: #6B8E23; /* Lighter olive green */
+}
+
+/* Contact Form Section */
+.contact {
+    margin-top: -90px;
+    padding: 40px;
+    background-color: #cdbfa2;
+}
+
+.contact h2 {
+    text-align: center;
+    font-size: 28px;
+    color: #103104;
+    margin-bottom: 20px;
+}
+
+.contact form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.contact label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.contact button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background-color: #103104;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.contact button:hover {
+    background-color: #103104;
+}
